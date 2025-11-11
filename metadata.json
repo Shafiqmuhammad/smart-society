@@ -1,0 +1,5 @@
+{
+  "name": "SmartSociety Admin Portal",
+  "description": "An admin portal for managing users, service requests, and society operations for SmartSociety. This interface allows for efficient user management, activity tracking, and provides an overview of the society's composition.",
+  "requestFramePermissions": []
+}
